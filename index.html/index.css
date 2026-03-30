@@ -1,0 +1,68 @@
+.div{
+    background-color: rgba(0, 0, 0, 0.87);
+    height: 1500px;
+    width: 700px;
+    padding: 20px;
+    margin-top: 50px;
+    border: none;
+    border-radius: 50px 0px 50px 0;
+}
+img{
+    border-radius: 40px 0px 40px 0px;
+    margin-top: 20px;
+    border: none;
+    box-shadow: 10px 7px 10px rgba(255, 255, 255, 0.466);
+    cursor: pointer;
+    transition: 1s;
+}
+img:hover{
+    border-radius: 50px 0 50px 0;
+    cursor: zoom-in;
+    box-shadow: 10px 10px 10px rgba(255, 255, 255, 0.726);
+}
+.text{
+    margin-top: 30px;
+    color: wheat;
+    font-family: Arial, Helvetica, sans-serif;
+    /* text-transform: uppercase; */
+    cursor: pointer;
+    transition: 2s;
+    padding: 4px;
+}
+.text:hover{
+    text-shadow: 3px 3px 3px wheat;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+}
+.text2{
+    margin-top: 20px;
+     color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+    background-color: black;
+    border-radius: 20px;
+    padding: 4px;
+    transition: 1s;
+}
+.text2:hover{
+    color: black;
+    background-color: white;
+    font-weight: bold;
+    text-shadow: 3px 3px 3px grey;
+}
+p{
+    color: black;
+    font-weight: bold;
+    margin-top: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(255, 228, 196, 0.637);
+    border-radius: 20px;
+    transition: 1s;
+}
+p:hover{
+    background-color: black;
+    color: rgba(255, 228, 196, 0.637);
+    text-shadow: 3px 3px 3px red;
+}
